@@ -1,4 +1,5 @@
 ### EX5 Information Retrieval Using Boolean Model in Python
+### date : 31-10-2026
 ### NAME: SAMYUKTH A
 ### REG NO: 212225240134
 ### AIM: To implement Information Retrieval Using Boolean Model in Python.
